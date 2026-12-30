@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny World</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Courier Prime', monospace;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    .gallery {
+      display: flex;
+      overflow-x: auto;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery img {
+      height: 300px;
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      border-radius: 0.75rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, rgba(0, 0, 0, 0.96), rgba(0, 0, 0, 0.98));
+      align-items: center;
+      justify-content: center;
+      touch-action: none;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 0.75rem;
+      box-shadow: 0 0 60px rgba(255, 255, 255, 0.4), 0 0 30px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+ <!-- Header (Loaded via JS) -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div id="header-placeholder"></div>
+</header>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header-placeholder").innerHTML = data;
+    });
+</script>
+
+  <!-- Main content -->
+  <main class="max-w-4xl mx-auto px-4 pt-8">
+
+    <!-- Hero Image -->
+    <section class="mb-8">
+      <img src="Interviews_files/Bilal.webp" alt="Interview Main Image" class="rounded-xl w-full h-auto shadow-md">
+    </section>
+
+    <!-- Interview Text -->
+    <section class="space-y-6 text-lg leading-relaxed pb-12">
+      <h1 class="text-2xl font-bold">Bilal.</h1>
+      <h2 class="text-xl font-normal mt-1">Agra, India</h2>
+
+      <p><strong>Tell me about yourself, and about your software agency.</strong><br>
+      My name is Bilal. I belong to Agra, and I'm born and raised here. I've completed my senior secondary education from Agra, and then I went to Jaipur for six to seven years, in between, because I usually occasionally go to Jaipur nowadays as well, as my office is in Jaipur. I got college placement at Auriga IT. It's a really nice company.</p>
+      <p>Apart from that, I have recently started my own software agency startup. And my goal was not something out of the world. It's very simple. It's just to deliver client projects that actually are very professional, and also budget friendly. Because what happens usually in this software company market is either people are not getting a very good product, or if they are going for the budget friendly ways, they are not getting the quality product, or if they are getting the quality product, they are having to pay a lot of money. And sometimes both. So my goal is to just make online presence for the business people who are doing their business, but don't have any online platform, in a budget friendly and a very professional and a good product, like the whole system. It will just save people from getting scammed, normally what I'm trying to say. Because tech is not something very difficult now, as it is. Anybody can just learn how to tech within a year or two or so. So what the thing is, if you are not giving people the best product, and you are taking, like, you're committing something, right? So what we do is, like, if you commit something, you must show them their template, with the best frameworks out there, like Next.js. Instagram also works on Next.js. Facebook also works on Next.js. It's a library built on the top of React.js. So React is owned by Facebook, Meta, and Next is like one step ahead of React, within the React library.</p>
+      <p>You told me that you created your own website using HTML, right? So you might know JavaScript. Some things have elemented into the HTML now, like certain plugins type of thing, you know, like for the formatting and that sort. Well, JavaScript is a simple programming language which actually helps for the web development. So if you want to integrate any functionality in your website, let's say if I click on any text, it should automatically land me on a specific page, and more things in an interactive way, that will be done by JavaScript. HTML, like giving the structure, right? I'm not explaining a technical term, like I'm speaking normal. But the HTML is for the static page, and the JavaScript is what's connecting, it's dynamic, to beautify it.</p>
+
+      <p><strong>How long have you had this entrepreneurship, your own company?</strong><br>
+      Well, I registered around six months ago, but I've been working and taking on projects, I think it's been like around one year or so. Even in my college days, if there's very small projects, like prototype, and I get some client, anyone, it was an experience, because I didn't earn any penny, because at the end I got stuck. You see, because I was learning, I sometimes take projects that I was not capable of completing, actually, but I'll take them as challenge, and later on thought that I can get my friends to work on it with some, because I already did not have any money, because I had time, but the problem was money. Because if I'm taking on any project, and it's like a mutual connection project, so I'm not getting anything up front, so I have been scammed by the clients, like you could say. It's not about, it was a whole experience, because I never had any experience before, never in marketing, so it was all like too much complex for me. But eventually I figured it out on the way. I had good and bad phases, both, in this, of course.</p>
+
+      <p><strong>Where do you want it to go?</strong><br>
+      Well, up until now I have created only friends and family projects, mostly, other contacts, but I have also some mutual friends whose project I had to deliver. I found them more comfortable, like, because I don't feel any kind of pressure, because he's my friend, which is like the guy we met today. He was the mutual friend. I met him only twice or thrice, so tonight was like the fourth time, I don't remember exactly, but we have met only a few times. So he told me that he wants a website for furniture and all. And he said a lot of things for me, which I don't want, because it was not like a client-side project. If he has said something, and then I have to do, because he knows how I do things, you know, that for me things are very cake walk, for me and my team. I said cake walk, yes, but still, bro, I don't know any cake walks. Then I had to commit it for free. Today I told you, and then that bro, he backed off on domain and hosting. He said he was gonna ask his brother. So you have your own business, you don't have to think about these kind of things so much, that I have to ask. I'm not saying that he's bad, maybe his brother is the man holding the financials, but what I'm trying to say, that's it. You create something if you are really, really serious about your business. That's the main point. It shows dedication, your dedication. So what I personally feel is to be more engaged in those kind of people who are actually serious in their own business.</p>
+
+      <p><strong>And it's all been web design projects? That's what you're specialized in, designing websites?</strong><br>
+      Apart from websites, like now I have my agency, what happened before, when I told you my projects were not very successful, the reason was those who committed to me through the work, this lack of a lot. The thing, because if you are giving any deadline, you can take more days. You can ask, if it's a three-day process, you can ask me, well, I will take 10 days. I don't have any problem, not at all. I will talk up front to my client, 10 days, 20 days, I will say even 12 days, because even I also prospect forecasting, a lot of times, either the work will be done very fast, or it will get slower and slower, according to the client's determination. It happens. And because I don't have any contract with them, they are this word-of-mouth thing.</p>
+
+      <p><strong>You were born and raised here in Agra. What is it like here?</strong><br>
+      It's kind of a model. It's very good. Neither too fast, nor too slow. You have everything in Agra. If you go and look around, because it's a tourist place, the city serves available things for the tourists. It's inbuilt, because the main source of Agra is Taj Mahal. It's one of the seven wonders of the world. That's why you are here, you see. And when I wake up, if I want to see the Taj Mahal, I can go on the roof and have a cup of tea. My house was even levitated even more. So yeah, I have the best view.</p>
+      <p>Just give me your best guess, there is a good room over there on the roof, on the top, where I was sitting, there was a kind of room, but it's outside, no roof. Think what we have made that room for, what it is being used for right now. Just give me a guess. A chilling music room? Nothing, nothing. We have made it a store room, like the old things, useless things are being stored there. I am like, fuck man, you gotta do something. But then again, once again, if I say that you have to do something about it, then I'm the only one who has to do something about it. You see, your brother is in Delhi, studying. He's younger than me. And are you the oldest? Yes, I'm the oldest.</p>
+
+      <p><strong>Do you prefer Jaipur to Agra, or Agra to Jaipur?</strong><br>
+      I mean, well, in the college days, the hostel days, the most fun years of the life. Then you have the college and the hostel friends, like we went to the same class, you make a lot of groups, and you are living in the same building, eating in a mess, having interaction, seeing diversity in the reality. Because when I grew up in Agra, let's say some tourist comes, so if you are a tourist, you are just traveling to have fun, be entertained, and find yourself, and it's good, you're feeling very well, and you don't mess around. But in hostel, you make a lot of friends, bro. It was very good. But as time changes, like years go on, some people got jobs in other cities, and all you got to do your own job, you have to manage a lot of things.</p>
+      <p>And Jaipur, where we used to live, was like kind of a remote area, Pratap Nagar. It is on the edge of the city, Jaipur, Pratap Nagar. So managing things are like very messy. In hostel, you got everything on your own. When you are living on your own, and you don't have a lot of services and all, it just feels disconnected. But within the hostel, you're sharing everything, so it is connected. So what happens, if you are even known to things, things get more harder there. You have to shift on your own, you have to manage everything about food, and this, and office, and all. But if you have friends there — so sometimes I went there for the office work, and whoever friend is living in any kind of place, I'm like, hey buddy, because now I'm going for one or two days, or a week at most, for the office, so I'm like, okay, I'm your guest now. Because I don't stay in hostel, or any hotel, and as long as there's someone I know, and I have been with, then you go. I'm very extremely extrovert.</p>
+      <p>It's good to be an extrovert, like, absolutely. You have to have an extrovert thing, because you are traveling. I told you, when a person travels, you're right about that.</p>
+
+      <p><strong>What's the current political situation in India?</strong><br>
+      It's so funny. Wherever I go in the world, everyone's like — it's like, if you see on a broader scale, people, what I've seen, society wants to be a fool. They like to be a fool. You see, like, open the internet, you will see society, like a group of very big people, wants to be stupid. They make each other, like, stupid decisions, which make this kind of system. We are on the base, everywhere, things are getting stupid here, somehow.</p>
+      <p>That depends on the person. If the person who you are coming and meeting with, on topics, will actually be willing to listen and to reply, right? Not everyone is like this. They have their own biasness. Like, they will listen, but not actually listen. This is the thing, what I'm trying to say is, people should open a window to understand, actually.</p>
+      <p>So here, what's going on, like, Prime Minister is Narendra Modi, and then there are states divided within India. So like, right now you are in Uttar Pradesh, Agra, so here is CM Yogi Adityanath, and you will go to Delhi, there will be another CM. Delhi is its own estate. Delhi is like, it's dividing a lot of states, you see. It's very intensive, yes, because it's been capital a lot of years ago, for a lot of times, only few of the times the capital of the regional India, because the shape and all have changed through hundreds of years. So the reason in India, there has been a capital mostly, and the financial capital of India is called Mumbai. It was Bombay. You might have heard of Bombay. Mumbai, both the same city. That's the latest name, yeah.</p>
+
+      <p><strong>People come out late here. Is this typical in any city, or is it because it's a touristic city? I wouldn't expect, in some places in the U.S., for on a Monday night at 10:30, for a cafe to have such a crowd.</strong><br>
+      Let's say I got a plan to meet my friends within the city, so either I will have a dedicated tea stall, or a cafe, and sometimes any random place. So people like to meet here.</p>
+      <p>But in general, what I have observed about Americans is that they like, they're very good with their time. Like, they value the time. That's what I felt. If an American person has dedicated some time, that deadline, the time, because time is the value.</p>
+
+
+
+     
+      <!-- Add more Q&A as needed -->
+    </section>
+
+ <!-- Photo Gallery -->
+  <section class="gallery" id="gallery">
+  </section>
+
+  <!-- Navigation Buttons -->
+    <div class="flex justify-between max-w-md mx-auto pb-10">
+      <a href="PatriziaCevio.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">back</button>
+      </a>
+      <a href="BarnyChristiania.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">next</button>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="" alt="zoomed image">
+  </div>
+
+  <!-- Script for Lightbox -->
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const galleryImages = [...document.querySelectorAll('#gallery img')];
+    let currentIndex = -1;
+    let touchStartX = null;
+
+    function showImage(index) {
+      const fullRes = galleryImages[index].dataset.full || galleryImages[index].src;
+      lightboxImg.src = fullRes;
+      lightbox.style.display = 'flex';
+      currentIndex = index;
+    }
+
+    function hideLightbox() {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+      currentIndex = -1;
+    }
+
+    function showNext() {
+      if (currentIndex < galleryImages.length - 1) {
+        showImage(currentIndex + 1);
+      }
+    }
+
+    function showPrev() {
+      if (currentIndex > 0) {
+        showImage(currentIndex - 1);
+      }
+    }
+
+    galleryImages.forEach((img, index) => {
+      img.addEventListener('click', () => showImage(index));
+    });
+
+    lightbox.addEventListener('click', hideLightbox);
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.style.display === 'flex') {
+        if (e.key === 'Escape') hideLightbox();
+        if (e.key === 'ArrowRight') showNext();
+        if (e.key === 'ArrowLeft') showPrev();
+      }
+    });
+
+    lightbox.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+    });
+
+    lightbox.addEventListener('touchend', (e) => {
+      if (touchStartX === null) return;
+      const touchEndX = e.changedTouches[0].clientX;
+      const diff = touchStartX - touchEndX;
+
+      if (Math.abs(diff) > 50) {
+        if (diff > 0) showNext(); else showPrev();
+      }
+      touchStartX = null;
+    });
+  </script>
+</body>
+</html>

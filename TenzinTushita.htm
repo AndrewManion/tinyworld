@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny World</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Courier Prime', monospace;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    .gallery {
+      display: flex;
+      overflow-x: auto;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery img {
+      height: 300px;
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      border-radius: 0.75rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, rgba(0, 0, 0, 0.96), rgba(0, 0, 0, 0.98));
+      align-items: center;
+      justify-content: center;
+      touch-action: none;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 0.75rem;
+      box-shadow: 0 0 60px rgba(255, 255, 255, 0.4), 0 0 30px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+ <!-- Header (Loaded via JS) -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div id="header-placeholder"></div>
+</header>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header-placeholder").innerHTML = data;
+    });
+</script>
+
+  <!-- Main content -->
+  <main class="max-w-4xl mx-auto px-4 pt-8">
+
+    <!-- Hero Image -->
+    <section class="mb-8">
+      <img src="Interviews_files/Tenzin.webp" alt="Interview Main Image" class="rounded-xl w-full h-auto shadow-md">
+    </section>
+
+    <!-- Interview Text -->
+    <section class="space-y-6 text-lg leading-relaxed pb-12">
+      <h1 class="text-2xl font-bold">Tenzin.</h1>
+      <h2 class="text-xl font-normal mt-1">Tushita, India</h2>
+
+      <p><strong>You were raised in a Catholic family. How did you come to Buddhism?</strong><br>
+      Actually, we are nominally Catholic, but they were not so religious. So I educated myself in a Catholic way. Not really, you know, but they were open. Also when I became a Buddhist, or other things, they were open to it.</p>
+      <p>I was very much interested in the spirituality of Catholicism. I even wanted to become a priest or a monk, already as a child, I wished as a child.</p>
+      <p>I had heard some people say that there's no real issue, like, Catholicism and Buddhism, maybe some things are in contradiction. Yeah, if you look really at it, because Catholics, they don't believe in rebirth, they don't believe in karma, and they say there's no creator god, which is actually quite — but there's no soul. So it's actually quite contradictory. But still many, I know some Benedictine monks, they practice, for example, Zen Buddhism. And I think it fits to the contemplative practice. So, but you can practice Buddhism on many levels.</p>
+      <p>And for you, what made you attracted to Buddhism after starting in Catholicism? Yeah, I was quite religious, until maybe I became seventeen, eighteen. And I also knew about all this abuse and things, and this gave me a lot of distance also to Catholicism. But also, it happened also in other Christian religious things. So it was not exclusively that, but also since I studied philosophy. So it was more questioning all types of things, including Christianity. Because of course, in Christianity, mostly it's like this: you have to accept, you have to believe. Buddhism was more attractive, that I was allowed to ask questions. Would we directly go against some dogma? Yes. The dogmatic thing, I struggle with too.</p>
+
+      <p><strong>How do you approach strangers as you would a friend?</strong><br>
+      I really enjoyed the talks about equanimity, and also the meditation exercise of imagining the friend, the stranger and the foe. And I also really liked, just at the entrance there to the gompa, there's a quote by the Dalai Lama about having the ability that when he meets a stranger, he can have very deep conversations and connect with them very personally, because they're not a stranger to him. And they're someone who he feels connected to. And I really like this idea, because I feel like, I was thinking about it even during the silence, just because always making assumptions about people, it gives you some prejudice or something before you even meet them. Instead of imagining them as your mother, you imagine them like, oh, I bet they're like this, I bet they're like this, instead of just being open. So I was just curious if you had any advice, other than continuing the meditational practice, of ways to apply that kind of thinking to approach strangers as you would a friend in the real world.</p>
+      <p>Yeah, I think actually we can practice it the whole day, you know. So you're already becoming aware of what happens in your mind when you encounter a new person, or even a person you know. Just from time to time, question this, and ask yourself, is this really true? You know, I think this is a good way. But of course, you need to be stabilized in some form of meditation. Otherwise, when some challenging person comes to you, it's very difficult. So I just would say, just do it again and again. Because we need a lot of repetition. Of course, first make some impact, but later on it loses the power. So it's good to renew it. Also think of, for example, that they all want to be happy, and they don't want to suffer. This is something like this. And maybe see them as a fully enlightened being already, although we don't know, because that also can change the relationship. And yeah, I think just to re-strengthen again and again this type of thinking, what we just said, that they are equal in the sense that they don't want to suffer, they want happiness, but also maybe they have been my mothers, many times ago. And I think even in Christianity, you can follow this thought, like, they are all your brothers and sisters. I think that's quite important. Or in Christianity, you would say that they are all children of God. So to say, there are a lot of similarities.</p>
+      <p>I think just try to strengthen, and maybe do some in the evening, some review, and also check, how did I encounter different people? You take three people from the day you just met also, and then equalize them.</p>
+
+      <p><strong>If I am neither my body nor my thoughts, what am I?</strong><br>
+      Another on the meditational side, it was the one on emptiness. When we were going, I was wrapping my head around when we did kind of the body scan. It's like, is this me? Is this who I am? Am I my toes? Am I my head? This part's my body. And then, no, got to an easy answer there. And then also with the mind, it made sense to say, am I my thoughts that are just passing through? No, that's not the whole essence of who I am. But then the next part was, I think we closed that meditation by just being all right with knowing that both of those are not true for now. But it's neither of those. And I was just wondering, this is my introduction, so very novice, but where would the thinking and awareness go after that? If you're not either one of those two individually, is the next thing to say there's another thing, or is it that it's a combination?</p>
+      <p>Yeah, I think actually this meditation continues a little bit. Maybe she left it out, because then you try to stay in this not-finding. It's not finding. But then it follows that still there's some I who is sitting, who's thinking about it, and who's meditating. And this is certainly only labeled, like a name. So it's not eradicating a sense of self. It's just eradicating a false sense of self. And we have to come to an understanding, what is the actual self, what is the correct self, which is just a type of label we put on ourselves, we put on others and also on things, in order to communicate. And they have, in this way, a certain reality. We are not eradicating this. But when we really look into it, we cannot find this very substantial, independent self. This we can't find.</p>
+      <p>So actually, that's the problem. It's quite complicated, especially with this last point, merely labeled. So I really can recommend, maybe read something about — I mentioned these books by Geshe Tashi Tsering, these Four Noble Truths books, Buddhist Psychology, the small, thinner books, and especially reading this Relative Truth and Ultimate Truth, to understand what is the difference and on which level we are speaking of an I, and then read after Emptiness, the following book after this. So I think then you get some understanding. And if you're even more interested in this, then read this book by His Holiness, Finding the Self. But as a preparation, I think the other two would be quite good. Because then we have to identify what we are actually negating. So if we are negating too much, which can happen — I don't find it, I don't find it here, so where is it — it can come to the conclusion there's no I at all, which is not true. There is some sense of I. Otherwise we would fall into nihilism. But normally we are just on the contrary side. We just think, okay, there's an I somehow, something like a core, and this makes the problems.</p>
+      <p>But normally, I think she left it out because it's quite complicated, then to think you're just resting in this not-finding of I, and then suddenly you twist the whole thing around again.</p>
+
+      <p><strong>What do you think about AI, and technology?</strong><br>
+      The last one was kind of just a fun thought one. Because I saw, sometimes in jokes came up ChatGPT. It was interesting, the day we went to the puja, there was someone sitting behind me, I'm not sure where he's from, he was a Westerner, and then behind him was Tibetan, and the two of them were very engaged in the discussion. He was doing some work with ChatGPT while we were waiting there, and she was very interested to learn it. So they were really having a good, in-depth, how-to-use, what-is-AI discussion. And then also, in the book by the Dalai Lama, The Universe in a Single Atom, I just read the first two chapters or something, but he starts talking about, in a technological age, how are we going to govern technology, so that it's not just taking the reins all of a sudden, and that becomes a third thing. And then I also thought of a friend who has gone through a breakup that's really destroyed him, and he, as an interesting example, has been using ChatGPT as a therapist, basically, for advice in this kind of thing. I was just curious, seeing that it's all around us, your thoughts about technology, and how things relate.</p>
+      <p>I think they are quite helpful, these tools. But of course, you can use it for different things. And I'm also a little bit concerned about how people use it. I think as a therapist is good, but of course also see maybe an actual therapist from time to time. Because it is knowledge-based, so to say. In the ChatGPT era, there are a lot of prejudices encapsulated now, about race, about gender, because it just copies what is there. But what I say, that people also get a really emotional connection to it, like our friends. If it's helpful, I think it's okay. And also, from time to time, I use it. But of course, energy which has to be put into the machines, I think will become a problem. Because maybe in the US, they already wanted to activate some power plant once again, some power plant. So I don't know, there's a lot of challenges connected with this. I think I use it from time to time, if I have also a question, for example. It's easier for me than on Google. So I can really make the prompt very precise.</p>
+      <p>Sometimes I'm joking here, maybe in some years you don't have sitting there your teacher, like a photograph, or in the meantime I can meditate or do something. But yeah, that's what I was thinking, like with The Universe in a Single Atom, where does it stop, if it is so advanced and we think it can just replace everything, we do anything, where does it stop?</p>
+      <p>Yeah, so I just think there will also be a backlash coming, so that people appreciate more real contact to a person, with all the mistakes people have, and so on. Also seeing that these machines, or this AI, also hallucinates sometimes, makes mistakes. You're only able to discover if you know your thing. Otherwise you cannot.</p>
+
+
+
+     
+      <!-- Add more Q&A as needed -->
+    </section>
+
+ <!-- Photo Gallery -->
+  <section class="gallery" id="gallery">
+  </section>
+
+  <!-- Navigation Buttons -->
+    <div class="flex justify-between max-w-md mx-auto pb-10">
+      <a href="PatriziaCevio.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">back</button>
+      </a>
+      <a href="BarnyChristiania.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">next</button>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="" alt="zoomed image">
+  </div>
+
+  <!-- Script for Lightbox -->
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const galleryImages = [...document.querySelectorAll('#gallery img')];
+    let currentIndex = -1;
+    let touchStartX = null;
+
+    function showImage(index) {
+      const fullRes = galleryImages[index].dataset.full || galleryImages[index].src;
+      lightboxImg.src = fullRes;
+      lightbox.style.display = 'flex';
+      currentIndex = index;
+    }
+
+    function hideLightbox() {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+      currentIndex = -1;
+    }
+
+    function showNext() {
+      if (currentIndex < galleryImages.length - 1) {
+        showImage(currentIndex + 1);
+      }
+    }
+
+    function showPrev() {
+      if (currentIndex > 0) {
+        showImage(currentIndex - 1);
+      }
+    }
+
+    galleryImages.forEach((img, index) => {
+      img.addEventListener('click', () => showImage(index));
+    });
+
+    lightbox.addEventListener('click', hideLightbox);
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.style.display === 'flex') {
+        if (e.key === 'Escape') hideLightbox();
+        if (e.key === 'ArrowRight') showNext();
+        if (e.key === 'ArrowLeft') showPrev();
+      }
+    });
+
+    lightbox.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+    });
+
+    lightbox.addEventListener('touchend', (e) => {
+      if (touchStartX === null) return;
+      const touchEndX = e.changedTouches[0].clientX;
+      const diff = touchStartX - touchEndX;
+
+      if (Math.abs(diff) > 50) {
+        if (diff > 0) showNext(); else showPrev();
+      }
+      touchStartX = null;
+    });
+  </script>
+</body>
+</html>

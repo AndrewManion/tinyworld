@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny World</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Courier Prime', monospace;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    .gallery {
+      display: flex;
+      overflow-x: auto;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery img {
+      height: 300px;
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      border-radius: 0.75rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, rgba(0, 0, 0, 0.96), rgba(0, 0, 0, 0.98));
+      align-items: center;
+      justify-content: center;
+      touch-action: none;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 0.75rem;
+      box-shadow: 0 0 60px rgba(255, 255, 255, 0.4), 0 0 30px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+ <!-- Header (Loaded via JS) -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div id="header-placeholder"></div>
+</header>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header-placeholder").innerHTML = data;
+    });
+</script>
+
+  <!-- Main content -->
+  <main class="max-w-4xl mx-auto px-4 pt-8">
+
+    <!-- Hero Image -->
+    <section class="mb-8">
+      <img src="Interviews_files/image021.webp" alt="Interview Main Image" class="rounded-xl w-full h-auto shadow-md">
+    </section>
+
+    <!-- Interview Text -->
+    <section class="space-y-6 text-lg leading-relaxed pb-12">
+      <h1 class="text-2xl font-bold">Bernard.</h1>
+      <h2 class="text-xl font-normal mt-1">Ngecha, Kenya</h2>
+
+      <p><strong>Where are you from, and how did you come to farming?</strong><br>
+      That's where I grew up. My previous education started from there. Then I moved to the western part of the country to study in secondary school, and came back to Nairobi just to finish up with secondary school, then go back to Western for university, but I never graduated.</p>
+      <p>And so when I dropped out of school, that's the idea of farming, because I love farming. I grew up around people's farms. So where we lived, there was a college that does this kind of agriculture. It's called bio-intensive. It's almost like permaculture, but bio-intensive, it's like planting, not biodiversity, but seeing crops in a large quantity, but different types in a farm, not like cropping or something, just crop, but a portion, you do like that. So I did it. I was not in the classes — I was auditing, but that's stealing their knowledge. So I did that for two years.</p>
+      <p>Then I started working in a farm called Roll. And the guy there saw how passionate I was. He was like a grandfather. And since he knows that I had experience on farming, he made me a leader. I started managing there. But it was too comfortable, the managing position. Managing was too comfortable. It was not a challenge. I needed a challenge. So I worked upon that thing: I'm too comfortable, I need to go and find new challenges. He told me, you have my blessings. You can go, and if it doesn't work out, you always come back home.</p>
+      <p>And that was when — I remember it was August 20th. That's the day that I came here. And when I came, because I had all this knowledge, and also Commander was very eager, and was very anxious, I didn't just say, I know much about it. I just keep my calm and do a little bit. But after a few years, he told me that, hey, you have your passion. So he told me, do you manage that place? I managed for a few years, then he told me, no, now lead the team.</p>
+      <p>And then we started the journey. But we were not doing it right, because we wanted the farm to be clean, to look nice. We forgot about the operation of the soil. We didn't know much. But we were doing it. We were doing it right, but how to do it, the way, the design was not okay. So we worked, then he got sick after a few years. So he got stuck there, because he couldn't go down or go somewhere to seek treatment. So he came up with this idea. He introduced us, and asked us to lead, because he couldn't. So he asked me to be the director, and I managed with some few supervisors. So we started working like a team.</p>
+      <p>And when he passed, after a few weeks, I decided that I have this friend of mine, who was trained by a permaculture coach called Natalie Topa. He's from Naivasha. I want you guys to go there and look, and see what he's doing, and see if you can come and introduce that here. Because running that kind of farming that we were doing, it was very expensive, and just how we can reduce the input and the expenditure. So when we came back after a week, two weeks, there was change. And this now, you see, when you see it now, it was different. And this is my dream. Now we are doing something positive.</p>
+      <p>Like I'm very proud of myself, and I'm very proud of the hands and the team, because now it's paying off. And whatever we are doing here is very important, because we are not just doing it for commercial purposes, but also for people to get there. Because if you don't get to learn, children have to learn, because if you don't get to enjoy it tomorrow, you have to pass it on to someone to take care of it also, because the world needs us.</p>
+      <p>That is my interest, from how I was born to where I am.</p>
+
+      <p><strong>How did you meet Commander?</strong><br>
+      No, I had a cousin working here. And he told me he was working for a man. So that's how I came here. And as I told you, I couldn't just pop out and show people that I can do this and this. I started working only, staying, just staying, working, like they know my family. That is how I met him. I climbed the ladder on the way up. And my cousin, he's not here. He's somewhere in the city. He loves the city. I don't.</p>
+
+      <p><strong>Why did you leave school, and how did the construction start?</strong><br>
+      For me, I was learning science, but that's something that I'm not passionate about. I love doing challenging things. Like, I love challenging myself. When I see things — because when I came here, a man does that dream of, if you see it, you can do it. And that's what I love doing. Even if you see it, they can do it. I love challenging myself. And that is the special thing about me.</p>
+      <p>And it matters, natural things. I don't like being in construction with cements or something. But sometimes I just do, because there's no option. But in construction, we actually started this with Commander. We started building something down there, it was our horse stables. And after three years, he told me, maybe because that building, some things up here and there, that we're building chicken coops. And they said, maybe you can do this. I said, yeah, I'll try. And since then, up to now, farming, construction, farming, construction. It all works together.</p>
+
+      <p><strong>What about this project, the cob expansion to the kitchen? Was there a specific challenge, or anything in hindsight you wish you had incorporated?</strong><br>
+      Before, my ways of building were different, because I'm a traditional guy. The way you build is very different to the way that I'm building now. Because I'm putting modern texture and some things in it, but it's still building the traditional way.</p>
+      <p>And for me, I don't like planning. And that's why you see, when I build something, I can make it better as I build. I don't have just a plan, like a blueprint that I can follow. I don't like it, because what happens if you want to add something later? And that's why you see the way the kitchen is going. I want it that way, because that is perfect for me. There's nothing like a challenge or something. And good thing with cob, you can change anything. You can, if let's say you want to add something now, you can also, because you can just break the walls. It is easy. Not like concrete and everything. So, if I'm not sure I want to use something here, I would love to break the wall, then step in the air. But like, if you break it, that is it. You have to re-do it again. Now, that is how I like it.</p>
+      <p>The only challenge that you have now is the weather, and cob when you're building it, it's water. That's why you have to re-do it. But for now, so far so good. That was my challenge.</p>
+
+      <p><strong>What do you like about foreign visitors, and what do you dislike?</strong><br>
+      For me, most people, I meet a lot of people. And I love meeting a lot of people, then getting to know them, getting to know how they work, how they move, and traditionally their culture, and how they communicate, plus how they live their lives. That is very important for me also, because we say diversity is the key. Getting to know much more is better than that you're sitting in a bubble somewhere, without knowing other worlds, how they live all this time, or whatever they do.</p>
+      <p>And actually, sometimes, sorry to say this, but people from America, they are a little bit challenging. And some in a good way, but some in a bad way. And let's say, in a good way, maybe in a good way, but those ones that are making it hard for me to believe that it is good things that come. But let's forget that and let's focus on good things.</p>
+      <p>And I see you are not that kind of person. You're a good person. I always watch, and I keep my distance. But whenever you see me talking to you, you must be a good person and a great person. That's how I find it, like, now this is a good person, that's not a good person. For me, just talking to them and observing them, that's a good thing for me, and getting to know people around the world.</p>
+      <p>Actually, it was sad, because you never know, like, if you have to know a person, after them, get to know them, like, how they think, how they work or something. You just don't assume that these people work like this, they work like this, they say something like this, they say something like this. No, we don't do that. Politically, socially, life, like, it's very different. Yeah, United States is very different.</p>
+      <p>Plus, United States, it's not like a whole, it's like many countries incorporated together. There's some things that I can just say, like, most Americans like this — no, especially for me, I find it difficult to get to know people. From New York, it's with you. It is the first time that we are talking, and you are from New York. I don't know. I couldn't know if you haven't told me that you're from New York. But most people, we don't really get close, like, get to know each other and talk really, talk better stuff or good ideas, just share good things in general. But with you, it was easy. I'm glad. It was awesome. And I liked it. Yeah, that's it.</p>
+
+
+
+     
+      <!-- Add more Q&A as needed -->
+    </section>
+
+ <!-- Photo Gallery -->
+  <section class="gallery" id="gallery">
+  </section>
+
+  <!-- Navigation Buttons -->
+    <div class="flex justify-between max-w-md mx-auto pb-10">
+      <a href="PatriziaCevio.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">back</button>
+      </a>
+      <a href="BarnyChristiania.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">next</button>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="" alt="zoomed image">
+  </div>
+
+  <!-- Script for Lightbox -->
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const galleryImages = [...document.querySelectorAll('#gallery img')];
+    let currentIndex = -1;
+    let touchStartX = null;
+
+    function showImage(index) {
+      const fullRes = galleryImages[index].dataset.full || galleryImages[index].src;
+      lightboxImg.src = fullRes;
+      lightbox.style.display = 'flex';
+      currentIndex = index;
+    }
+
+    function hideLightbox() {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+      currentIndex = -1;
+    }
+
+    function showNext() {
+      if (currentIndex < galleryImages.length - 1) {
+        showImage(currentIndex + 1);
+      }
+    }
+
+    function showPrev() {
+      if (currentIndex > 0) {
+        showImage(currentIndex - 1);
+      }
+    }
+
+    galleryImages.forEach((img, index) => {
+      img.addEventListener('click', () => showImage(index));
+    });
+
+    lightbox.addEventListener('click', hideLightbox);
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.style.display === 'flex') {
+        if (e.key === 'Escape') hideLightbox();
+        if (e.key === 'ArrowRight') showNext();
+        if (e.key === 'ArrowLeft') showPrev();
+      }
+    });
+
+    lightbox.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+    });
+
+    lightbox.addEventListener('touchend', (e) => {
+      if (touchStartX === null) return;
+      const touchEndX = e.changedTouches[0].clientX;
+      const diff = touchStartX - touchEndX;
+
+      if (Math.abs(diff) > 50) {
+        if (diff > 0) showNext(); else showPrev();
+      }
+      touchStartX = null;
+    });
+  </script>
+</body>
+</html>

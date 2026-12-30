@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny World</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Courier Prime', monospace;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    .gallery {
+      display: flex;
+      overflow-x: auto;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery img {
+      height: 300px;
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      border-radius: 0.75rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, rgba(0, 0, 0, 0.96), rgba(0, 0, 0, 0.98));
+      align-items: center;
+      justify-content: center;
+      touch-action: none;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 0.75rem;
+      box-shadow: 0 0 60px rgba(255, 255, 255, 0.4), 0 0 30px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+ <!-- Header (Loaded via JS) -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div id="header-placeholder"></div>
+</header>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header-placeholder").innerHTML = data;
+    });
+</script>
+
+  <!-- Main content -->
+  <main class="max-w-4xl mx-auto px-4 pt-8">
+
+    <!-- Hero Image -->
+    <section class="mb-8">
+      <img src="Interviews_files/image020.webp" alt="Interview Main Image" class="rounded-xl w-full h-auto shadow-md">
+    </section>
+
+    <!-- Interview Text -->
+    <section class="space-y-6 text-lg leading-relaxed pb-12">
+      <h1 class="text-2xl font-bold">Mani.</h1>
+      <h2 class="text-xl font-normal mt-1">Limuru, Kenya</h2>
+
+      <p><strong>How did you come to be living here?</strong><br>
+      At least it's not getting into the house, as compared to the small house where my kitchen was my work table, etcetera, etcetera. Was that why you were here? No, someone moved out there, so you could take it. Someone moved out, okay, and the doctor did not even want me to move in. Oh man. She gave this land to the temple, which is in town, the biggest temple. This Hindu temple? Yeah, yeah. So all this land, so this side and the other side, as you came up for the junction here, right? Yeah, and the other side also. Oh really? Well yeah, I was like, look at the forest, that's pretty cool, because of the way it dips down into the valley, yeah, the different trees. Yeah, so you can see that from the other side.</p>
+      <p>And this is the yoga hall. Cool. So he built the yoga hall, and then he wanted to develop — so when he gave the land to the temple, they tried to develop it, but there are people who live here. Wow, this is beautiful, isn't it? Wow, yeah. So it's also my gallery, all the stuff that I have made, from candle holders to sculptures to light art pieces to that bench. You made this one? Yeah, and to this one. I've been trying to ask as well about how to make these wood carvings and stuff like that. Yeah, sorry, so I made that one, and then I was like, I'd like to make a modern version, like a contemporary version. So see that the blue epoxy resin eye is there? Yeah. So that's an elephant also, and this table here is the modern version here, okay, with the two elephants facing that one. So yeah.</p>
+      <p>And so that's my yoga hall. Yeah. And now I'm making a dressing table for my mom. Does she live in there? Yeah, she lives in Tilisi, which is on your — yeah, I went there to catch the matatu to get to Narok. Yeah.</p>
+
+      <p><strong>This was a greenhouse. How did it become a sauna?</strong><br>
+      So this was a greenhouse. All this is clean, so I'll open the other side. So this was a greenhouse, and I decided, I will ask the doctor if he would be okay for me to make something out of this. And oh, this is sliding down, I should take care of that. So yeah, I decided to make saunas, and he had this T&amp;G which were in his garage for thirty years. Wow. So they were quite dusty, and so I had to kind of do some good work. These are called T&amp;G? Yeah, tongue and groove. So yeah, I did that, and I'm quite happy with cleaning parts, so the inside is quite new. So this will be a changing space. Okay. But it's also another one. Wow. So that's how it looks like, I can change in here.</p>
+      <p>And I'll just give you two or three pointers. So you have a timer, okay, start. Time to get — I'll just take a shower, shower there, and keep up our temperature. And like, I grow — is it with a stick measurement which is in there? If it gets too hot in there, you can always open that. So while it's all custom made, like the thermometer, the vents. And the vent, yes, the moment I could not find any, I asked Els if she could get it, that she was coming back from the Netherlands. But it looks like it's custom made, so I'm happy. Yeah, looks like blend with that. It does, yeah. But yeah, the vent I had to make. Quite proud of my such small vent. Yeah, it's awesome.</p>
+
+      <p><strong>You were saying it's really like the sealants, you know, super focused on, right?</strong><br>
+      Yeah, so the thing is, in the other one, you will see the wood was not really dry. Just behind the stove, you will see an opening and you will see the silver aluminum foil. So if the wood is not really dry, of course you will not have these problems. And in Kenya, they always have this thing, they don't tell you what — they do not have something, they say, we have it. Yeah. And then you realize that they just don't want to lose the market, but then they keep on doing the same thing, they sell you some kind of products. So I had to make these tongue-and-grooves, for example, because I realized that the stuff that they were going to make was not so cool. So I did all this work, all the sanding and then all the mounting, just because in the other one I realized that the wood was not completely dry. So as soon as the stove was reused after two or three times, you will see a space with the silver, okay, so between the T&amp;G outside and the T&amp;G inside here, between the stud which is holding the middle of this one, like there's a piece of wood here, and another one, and this and the horizontal one. That's why I stuck the aluminum foil, but then it goes all the way, all the sides, yeah, and the top.</p>
+      <p>But then again, because we have a lot of wild rats here, I did not want them to get into the roof, or get into between the T&amp;Gs inside or outside, because then they would tear the aluminum foil. So I put the gauze. Gauze? Yeah, gauze, so that they cannot bite through. Okay. So like really tight and completely well placed, then the aluminum foil, and then the top part of the T&amp;G.</p>
+      <p>And I don't know if you have any other questions, but yeah, normally people have kind of like a dossier here. Who comes to sit here, and then why do you really need that? No, it's kind of nice to have the air. Yeah, and also I think it's already really hot in there. If you have less space, because there's a lot of blockage, then it reverberates and you have more heat on this side than under here. So of course, if you're sitting here, you might get some cold current if it's not completely open, because then there's kind of like a regular cooler temperature down here. And if it was closed, then it has to be really closed, and then make sure — I think maybe I'm wrong, but yeah, it's very interesting. So that makes it easier to have kind of like a regular low temperature here, and up here higher. Generally, like here or here will be the same. If it was closed, I think it would be hotter out here, and as soon as you sit down, you could get some cold. Yeah, the thing starts getting cold, right?</p>
+      <p>And everything else is like air very tight. I mean, like everything, even the door. Yeah, I have to put the leather, so that at least this door is not made for the sauna, so I had to put a couple of layers and make sure that it's leather. Well, so cut strips, and then make sure that thick enough to really close and make it airtight. Of course, I missed one or two places, but when it's really hot — for example, I'll just show you right here, when you're in here changing, you will see that there's some space here, but then I try to put one piece of leather. Because the thing is also, you don't want to put plastic, because then if it's too hot, then the plastic is kind of like melting, or some residue might get into the hot air space.</p>
+      <p>And these are coat hangers with the marbles. So I'm quite happy with YouTube giving me inspiration. Yeah, so wow, that is cool. Yeah, it works really well. Yeah, so you just tuck your coat in there and then it sticks more because of gravity. Yeah, and for example, that's cool, it's such a simple design, effective. Yeah, yeah.</p>
+      <p>And what else? Yeah, the loofah material for lighting, that's quite good, because I have a solar panel, a solar panel which lights this up at night. But then of course, in the rooms I did not have light, so I put LED lighting. But then on the outside, I was like, oh, maybe loofah would be great, because then that light is diffused. Yeah, soft light. Yeah, I like to set up to have the showers in between, like, you know, the open air. Yeah. And I like the idea that it feels like nature is so close, you know. It's not like I had to put some cement in and something. You feel like — as I took, I used only the space that I needed. Yeah, it really fits, yeah, it's perfect. Yeah, without digging so much into the nature and not disturbing at all. Yeah, wow. So you can imagine that all this was supposed to be a greenhouse. Amazing, it's cool to have the recycled purpose projects here. Yeah, yeah, it's nice.</p>
+
+      <p><strong>How long did it take you to build?</strong><br>
+      Five months. Five months? Well, but alone. Yeah, so of course, if you have people, and you were also doing like your yoga classes, you couldn't put all your time. No, yeah, well, of course other things are going on. The yoga classes were the only other job that I was doing, so I devoted my mornings, afternoons, evenings, except for the yoga classes. So I built everything from scratch, foundation, with these small things to hold up. Oh wow. Yeah.</p>
+      <p>And then so you really like took everything from the old structure and kind of took it apart before creating this. It wasn't like — so the old structure was all in the garage. So that means that this panel, yeah, they were like one, two, three, four, five, six, seven, eight, sixteen, seventeen, and then these big panels, they were all in the garage. So I think it would have taken shorter if I was making the outer ones, because I had to sand, then put linseed oil, and then put them up, and then check if they are — because they were not put in the order, so I was like, shit, man, trying to fit them, and then I wasted something like two weeks. Then I realized I cannot get the original way that they were put up, because they had these big nuts and bolts. So then I realized, fuck it, I'll just take off the bolts and then start again.</p>
+      <p>And so, sorry, the T&amp;G did come in like it was a piece, like a panel, or you didn't have to assemble? No, no, no, yeah, it was already in a panel. So this is one panel, and we cut another opening from it. Sorry, you cut the opening for the door? No, no, it was there. Oh, it was, okay, yeah. So it was a hospital, like a clinic. So this was his first clinic. So I just put it up like he had done it, but then not really, because this is not supposed to be visible, it's supposed to be here, so it's smaller. Meaning there was no — this was all one thing, and meaning that there was space on the outside to step into the clinic. Yeah, so there was no space here in the middle, this was together.</p>
+
+      <p><strong>About the treatment of the wood — for outside you sand and use linseed oil, but for the inside, when it's getting so dry inside the sauna?</strong><br>
+      Linseed oil. Linseed oil will keep it, keep the moisture in, yeah, and also at least you're sure that there is no mold. Yeah, because the thing about saunas, you have heat and cold and heat and cold, so it could be a very good environment for mold and fungi. Yeah, so you have this one is tiles, one, and this one is wood. Okay, at least I know with the tiles I can clean it really well. With the wood, I'm not so sure, so I'm testing also to see how things work. But I did put linseed oil on those here, so that when you're leaning, it's not all the way up, but at least shoulder level for everyone, I say around, and the benches, and yeah, that's it. Okay, just the area which is in contact with water, I'm sure that it's protected.</p>
+      <p>The thing is, of course, I keep cleaning after everyone comes, and I check, and then I clean up, just in case, just to see if there is mold coming up. You never know, I mean, with this cold weather, and since I'm using it only once a week, I just want to be sure that, yeah, that's proper. Yeah, cool. Coming back. Cool, thank you.</p>
+
+
+
+     
+      <!-- Add more Q&A as needed -->
+    </section>
+
+ <!-- Photo Gallery -->
+  <section class="gallery" id="gallery">
+  </section>
+
+  <!-- Navigation Buttons -->
+    <div class="flex justify-between max-w-md mx-auto pb-10">
+      <a href="PatriziaCevio.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">back</button>
+      </a>
+      <a href="BarnyChristiania.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">next</button>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="" alt="zoomed image">
+  </div>
+
+  <!-- Script for Lightbox -->
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const galleryImages = [...document.querySelectorAll('#gallery img')];
+    let currentIndex = -1;
+    let touchStartX = null;
+
+    function showImage(index) {
+      const fullRes = galleryImages[index].dataset.full || galleryImages[index].src;
+      lightboxImg.src = fullRes;
+      lightbox.style.display = 'flex';
+      currentIndex = index;
+    }
+
+    function hideLightbox() {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+      currentIndex = -1;
+    }
+
+    function showNext() {
+      if (currentIndex < galleryImages.length - 1) {
+        showImage(currentIndex + 1);
+      }
+    }
+
+    function showPrev() {
+      if (currentIndex > 0) {
+        showImage(currentIndex - 1);
+      }
+    }
+
+    galleryImages.forEach((img, index) => {
+      img.addEventListener('click', () => showImage(index));
+    });
+
+    lightbox.addEventListener('click', hideLightbox);
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.style.display === 'flex') {
+        if (e.key === 'Escape') hideLightbox();
+        if (e.key === 'ArrowRight') showNext();
+        if (e.key === 'ArrowLeft') showPrev();
+      }
+    });
+
+    lightbox.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+    });
+
+    lightbox.addEventListener('touchend', (e) => {
+      if (touchStartX === null) return;
+      const touchEndX = e.changedTouches[0].clientX;
+      const diff = touchStartX - touchEndX;
+
+      if (Math.abs(diff) > 50) {
+        if (diff > 0) showNext(); else showPrev();
+      }
+      touchStartX = null;
+    });
+  </script>
+</body>
+</html>

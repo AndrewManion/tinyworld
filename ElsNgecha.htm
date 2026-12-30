@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny World</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Courier Prime', monospace;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    .gallery {
+      display: flex;
+      overflow-x: auto;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery img {
+      height: 300px;
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      border-radius: 0.75rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, rgba(0, 0, 0, 0.96), rgba(0, 0, 0, 0.98));
+      align-items: center;
+      justify-content: center;
+      touch-action: none;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 0.75rem;
+      box-shadow: 0 0 60px rgba(255, 255, 255, 0.4), 0 0 30px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+ <!-- Header (Loaded via JS) -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div id="header-placeholder"></div>
+</header>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header-placeholder").innerHTML = data;
+    });
+</script>
+
+  <!-- Main content -->
+  <main class="max-w-4xl mx-auto px-4 pt-8">
+
+    <!-- Hero Image -->
+    <section class="mb-8">
+      <img src="Interviews_files/image022.webp" alt="Interview Main Image" class="rounded-xl w-full h-auto shadow-md">
+    </section>
+
+    <!-- Interview Text -->
+    <section class="space-y-6 text-lg leading-relaxed pb-12">
+      <h1 class="text-2xl font-bold">Els.</h1>
+      <h2 class="text-xl font-normal mt-1">Ngecha, Kenya</h2>
+
+      <p><strong>How did you come to possess this land?</strong><br>
+      I don't possess it. It's the family land of my late husband, and I live in the family home. I take care of the family one — not only take care, I make it better — but I'm the one living here.</p>
+      <p>Commander has brothers and sisters. There's no plan yet, that's what I'm working on now, so it's divided on paper, it's divided over — how many? Four brothers, five sisters, no? Four and four, I think, eight. Yeah, because there were nine siblings, but one died very early. It's divided over eight plots. Commander's plot, so that's mine now, that's officially on my name, is where we're doing the playground in the forest, the last part is mine. And then this, the house, and around the house, that's not on anybody's name. Well, that's on the family land. That's not bad, because that's where the graves are and the family home, so that's not divided.</p>
+      <p>And how long has it been in Commander's family? Because you said before it was all bush. Yeah, somewhere in the seventies, so this is not ancestral land, because that was taken away by the British. And then they made a lot of money in Nairobi with their business. They were really good business people, and his parents are known for being business people. Anyway, so they made money, and then his father had an accident and he got some money — how do you call that, the money you get from when somebody has — so his father couldn't work properly anymore, his leg was — after that accident, and then he got money from the insurance. And together with that money and the money they made with their business, they decided, now I want to buy land. Because for Kenyans it's very important to have land. Where are you going to be buried? Land is a big thing. They also always ask me, how much land do you have in the land?</p>
+      <p>So they bought this land, I don't know which year exactly, somewhere in the seventies, and then in the eighties they built this house.</p>
+
+      <p><strong>In an abstract way, how does the landscape affect how you perceive your home?</strong><br>
+      The question is how I perceive my home? This house is not just plopped randomly on some land, but the land affects how you think of it here. What I find a pity — I don't know if that's an answer to the question — what I find a pity is that they didn't build it with a beautiful view over there. They built it right next to the neighbors, which is maybe, I don't know why they did that, maybe for safety, or because it's nice to be together with people, next to the road, maybe convenient.</p>
+      <p>How about reprieve from the city? Because I know you've said you're always very relieved when you can leave Nairobi and come back here and just kind of take a breath. Also, my home is a sanctuary because of the location. It also made, or makes, that I don't have the family every — you know, Commander's family in Nairobi, they are constantly in each other's house, it would drive me nuts. Commander always said, it's good we are not so close, they don't come to hang out every day. I mean, they visit, but not all the time.</p>
+      <p>Sometimes it's difficult that it's isolated, because I would like to have a bit more, that I can easily go see a friend, have a cup of coffee and go home, you know, like in Amsterdam, I used to think, oh, I come from the supermarket, oh, let me go say hello to so-and-so. And here I have to make a plan and it will cost me half a day if I want to go see somebody, and then I never really do it. So it's also a bit, I wouldn't say lonely, but yeah, isolated. That's why we started welcoming visitors. It's nice if people come to me.</p>
+
+      <p><strong>What is the part of your home which most represents who you are?</strong><br>
+      The living room. The living room is open. The doors are always open and people walk in and out.</p>
+
+      <p><strong>Is there any one thing you would like to improve about your home, that you feel it's missing?</strong><br>
+      It could also be the roof. The roof, those tiles. When we started, we had like ten, fifteen spare tiles for the roof. I think I only have two left, because sometimes when they climb on the roof, something breaks. Commander has searched all over the place, all over Kenya. It can't be found anywhere. So now we're not allowing anybody on the roof anymore.</p>
+      <p>Also light. We always have to turn on the lights. It's always dark in the house. It's a wonderful house because with the thick walls, it can be pretty hot here also, and then it's always cool, it's always comfortable in the house. But the lights, they didn't do that good.</p>
+      <p>And maybe a fireplace in the bedroom. When it's really cold, because we don't have any other heating, when it's really cold, I think, I really have to go to the bedroom, it's too cold. Other than that, no, it's really pretty well designed, I must say.</p>
+      <p>How about here on the whole compound? I know you have lots of projects in mind, maybe eco-brick houses that you wanted to add, or to build more of a station out of the eco-bricks, you have the kitchen expansion coming, and the other kind of big things on the horizon. I think for the time being, I'm done. Of course, this kitchen, if we had known, and if we had had the money, I would have made this kitchen much bigger in the first place. We made this kitchen and then we discovered that it's way too small. And I would have done this roof with natural materials. This roof was expensive. And now I'm finding out that with this makuti, with this reed, it's much cheaper. This one you got from your farm now, just housing up in the farm, the reeds? No, no, no, but from around. They just take the pickup, they go pick it somewhere. I think I've paid for this roof, I've paid two thousand shilling for the reed. What? It's nothing. It's nothing.</p>
+
+      <p><strong>Those are my standard questions. Is there any burning information we can add to it?</strong><br>
+      Now about building, I'm very happy that we did it slowly, slowly. Because if we would have come here and we would have planned, okay, we need an outside kitchen and we need animal area and we need an area with a big roof, maybe we would have designed it in a way that was not practical. The outside toilets — over the years, it's slowly developed. We had the time to observe how the activity streams are.</p>
+      <p>Like the toilets, for a long time, we had the idea that we had to put the toilets out in a corner. And then we planted that bus in the middle, just because we just parked it there. Anyway, and then later, we did the toilets behind the bus. We've been thinking about those toilets for a long four years, because we didn't have money, so we didn't do anything. But we did have time to think, where do we actually want to make them? And that's the best spot, because people come from that entrance and it's close to the sink pits that were already there for the house. And it's a bit hidden. In the end, that's the best spot. But initially, we thought, oh, if we had had the money in the beginning, we would have built these toilets here in the corner. That was our first idea. Now you see, they are there in a central place. People come in from this gate, in the dining area. It's very central.</p>
+      <p>And also, the office. Initially, when we built this structure, we thought, okay, then we have a kitchen, and then we have a storage, and we have an office. But the office up here is totally not handy. The office should be in the central place. Everybody runs up and down to that office. So because we didn't do it immediately, we got a better idea.</p>
+      <p>Of course, that doesn't really work like that in the western world at all. There, you make a plan, and everything is on paper, and when everything is on paper, and the money is there, and then they build. The permaculture phrase, small and slow solutions, is really very nice, because now, when you are doing slow, you are really able to — when you go to the next step, the mistakes that you did in the first one, you're not going to do it in the second step. But if you put all the toys there in the beginning, and then you realize you did not place them in the right place, it's going to cost you a lot to push them to another place. But now, when you are doing them after observation — of course, also the permaculture principle of observe and interact. So you observe first, and then you interact. Then when you observe them, it really helps you to know exactly where to place things.</p>
+      <p>We have a worker, like now, coming from the area to the toilet. You can imagine how much energy will be wasted in the whole day. So you place elements according to the energy. Efficient. Observation is very important. It doesn't make sense, so when you go slow, it helps you to see what is the very end. And then, if you have the money, you put everything, and then later on you'll realize that this was done its own way, and what do you do now again? Why do you need maybe to place that thing again?</p>
+      <p>So when we started learning about permaculture, we thought, with a lot of permaculture principles, we thought, yeah, that's common sense. But yeah, that's what we already do here. About building also, maybe.</p>
+      <p>I don't know if that's relevant, but Commander built all these wooden structures. And also, behind the house, what is now storage, that was chicken houses. One day, I said, it would be nice to have fresh eggs. Let's have some chickens. The next day, he was building this chicken palace. But he never had any drawing. No, just, he went for it. Okay, we want it to be this big, so put four poles for the foundation, and he just started.</p>
+
+
+
+     
+      <!-- Add more Q&A as needed -->
+    </section>
+
+ <!-- Photo Gallery -->
+  <section class="gallery" id="gallery">
+  </section>
+
+  <!-- Navigation Buttons -->
+    <div class="flex justify-between max-w-md mx-auto pb-10">
+      <a href="PatriziaCevio.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">back</button>
+      </a>
+      <a href="BarnyChristiania.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">next</button>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="" alt="zoomed image">
+  </div>
+
+  <!-- Script for Lightbox -->
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const galleryImages = [...document.querySelectorAll('#gallery img')];
+    let currentIndex = -1;
+    let touchStartX = null;
+
+    function showImage(index) {
+      const fullRes = galleryImages[index].dataset.full || galleryImages[index].src;
+      lightboxImg.src = fullRes;
+      lightbox.style.display = 'flex';
+      currentIndex = index;
+    }
+
+    function hideLightbox() {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+      currentIndex = -1;
+    }
+
+    function showNext() {
+      if (currentIndex < galleryImages.length - 1) {
+        showImage(currentIndex + 1);
+      }
+    }
+
+    function showPrev() {
+      if (currentIndex > 0) {
+        showImage(currentIndex - 1);
+      }
+    }
+
+    galleryImages.forEach((img, index) => {
+      img.addEventListener('click', () => showImage(index));
+    });
+
+    lightbox.addEventListener('click', hideLightbox);
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.style.display === 'flex') {
+        if (e.key === 'Escape') hideLightbox();
+        if (e.key === 'ArrowRight') showNext();
+        if (e.key === 'ArrowLeft') showPrev();
+      }
+    });
+
+    lightbox.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+    });
+
+    lightbox.addEventListener('touchend', (e) => {
+      if (touchStartX === null) return;
+      const touchEndX = e.changedTouches[0].clientX;
+      const diff = touchStartX - touchEndX;
+
+      if (Math.abs(diff) > 50) {
+        if (diff > 0) showNext(); else showPrev();
+      }
+      touchStartX = null;
+    });
+  </script>
+</body>
+</html>

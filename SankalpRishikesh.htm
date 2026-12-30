@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny World</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Courier Prime', monospace;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    .gallery {
+      display: flex;
+      overflow-x: auto;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery img {
+      height: 300px;
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      border-radius: 0.75rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, rgba(0, 0, 0, 0.96), rgba(0, 0, 0, 0.98));
+      align-items: center;
+      justify-content: center;
+      touch-action: none;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 0.75rem;
+      box-shadow: 0 0 60px rgba(255, 255, 255, 0.4), 0 0 30px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+ <!-- Header (Loaded via JS) -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div id="header-placeholder"></div>
+</header>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header-placeholder").innerHTML = data;
+    });
+</script>
+
+  <!-- Main content -->
+  <main class="max-w-4xl mx-auto px-4 pt-8">
+
+    <!-- Hero Image -->
+    <section class="mb-8">
+      <img src="Interviews_files/Sankalp.webp" alt="Interview Main Image" class="rounded-xl w-full h-auto shadow-md">
+    </section>
+
+    <!-- Interview Text -->
+    <section class="space-y-6 text-lg leading-relaxed pb-12">
+      <h1 class="text-2xl font-bold">Sankalp.</h1>
+      <h2 class="text-xl font-normal mt-1">Rishikesh, India</h2>
+
+      <p><strong>When did you move here?</strong><br>
+      I moved on 15th May, when the weather was 47 degrees.</p>
+      <p>What was the scene? It was actually amazing, because I came from Kedarnath with my family. And we were around 60 people traveling together. I took all my family when I moved back from US, to a spiritual pilgrimage. Entire my family, so 60 of them were there. So we came back to Rishikesh, and I was walking and I met one guy. I met one guy at the coffee place, and he said, oh, there's one place on rent. And one guy spoke about the hostel possibility. And I was like, oh, it sounds nice as an investment. I said, okay, I can do it. And then I found one of the owners, and they just made a new property. So we took it on the lease, and we said, okay, I will invest in it. So it was literally one hour decision. Never thought that it will turn out like this. Seven years.</p>
+
+      <p><strong>How did you come to possess this land?</strong><br>
+      The thing is, it's a very small city. So if you see, it's only like a kilometer of thing. And especially this 300 meters of this road, Lakshman Jhula. So I met one guy, and he has a shop. So he introduced me to a guy who has his own property, and they were building. They wanted to show me, to get clients or to recommend someone. And I liked the place. It was open. And I said, oh, it's a huge land, and it's very open. It's close to the Ganga. And what if I take it? And then from there they said, okay, let's talk about it. And then we took it in the end.</p>
+      <p>Was it pretty straightforward to buy? No, first we started as a lease. So we took it on a lease for three years. And at the end of that you bought it? That one is behind this hostel, currently. So this one was the land. So when COVID came, and that hostel became very popular in our Indian culture, and when COVID came, the owner increased the price double. And we were not ready to pay that amount of money. So this land, the owner was very nice. She was an old lady, and no one likes her. So she called me, oh, you are such a nice guy, and you worked so much here, and we don't want you to leave. If you want, you can take my land. And I told her, I don't have money now for construction or something, because I lost a lot of money in the previous hostel. And she said, don't worry, just take it. And then it happened, and we got this one. Now we have two.</p>
+
+      <p><strong>How does the landscape affect how you perceive your home?</strong><br>
+      I think the very most important part is the landscape. Like, I want something, when I enter, I should feel also peaceful and calm. And I was pretty sure that I don't want to create a building, and I need a lot of plants. So when you walk inside the parking lot, or any property close by, you will not see anything like this. Everything is very cement and stone, and every inch is used as construction. So when we had this opportunity of the land, I was pretty sure that I want this many plants, that rooms have to be ground floor, we don't want two floors, and also we want to minimize the things, so it's more sustainable in the environment. Finally also, we respect about the load pressure on this mountain. We don't want to create a huge building there. And when you enter, actually there were two plants just on the door. So when you walk in, something where plants are there, so your perception already changed, and you walk with some energy in it. And once you walk, it's an open space more, and it gives you a very relaxed feeling. And then you see all the rooms and the garden. Our garden has grown up a lot. But when we got it, it was just barren land, and how it turned up, I'm so proud of it. It's very important, I think, the landscape of the plants which we plant.</p>
+      <p>So I was sure, okay, we want this plant. We studied a lot about plants, the smell, the flowers, the flowers that smell in the night, the flower that smells in the day. I was very picky about it, and we planned that way also. Because there was zero plants, zero trees, zero plants in land, so we also wanted some trees that grow faster, so that in two, three years we have shadow, because the sun is very hot in summer here, 47 degrees, so we need a lot of plants to cool down the area also.</p>
+      <p>What about the surrounding and seasonal things? Like, what is the effect of living in a place that has these huge monsoon seasons, and you're right next to the Ganga? Actually, it's very beautiful here. When you come from summer, 46, 47 degrees, and Rishikesh is very busy from September to June, so these two months for me is like my rest time. And I love Rishikesh in monsoon. Otherwise, when you see Rishikesh, it's full with dust. You cannot see even that mountain, which is just out in front of us, clearly. And the monsoon is a part of it. And we are in a safe position also, nothing will happen here. Even if the river rises a lot, the water will never come here. But in monsoon, actually, it's very green. And wherever you go, you see the green mountains, green plants, and this is very good, actually. And Rishikesh has something, some energy, which I cannot explain. But if anyone is leaving Rishikesh, you can ask them, they cannot explain why, but there is something in Rishikesh. The energy is very different.</p>
+
+      <p><strong>What is the part of the hostel which most represents who you are?</strong><br>
+      If you see the design of the hostel, near the cafe or the common space, I wanted to create this half moon. So I like to do something which is new, or challenging, or a bit different than the normal. So even if you see our rooms, it's like a two-floor loft kind of a room. So I like to try. I'm a very risky person. I like to take risk. I like to try new things. So when I was studying, and when I was trying to build my place, I went to a lot of Pinterest pictures. I'm like, okay, and then got some idea, and I want to take that risk. So when you walk here, you will see the design also. If you walk outside and you see, all the buildings have similar designs, the tiles, how they look, the rooms, the lights. So I was very sure what I want. Even in the rooms, you will not see the normal lights. They're all designed, and different kinds of designs, specific about it. And I think that should present me. And about the garden, that keeps you calm. And I'm very calm. I'm a very super calm person. Nothing makes me so angry that I can lose my control. So when you walk here, I think this place also is same. Nothing can keep you out of it. It's straight away, like, everybody comes and they say two, three things. Like one, this is a good vibe. And this place is like super quiet and calm, compared to, of course, it's in India, of course it's noisy everywhere. But in general, it's quiet, especially just close to the famous point. And if you see our tower, that's my ego standing there for four years now, which you have to resolve.</p>
+      <p>Yeah, but I think everything, as a personality that I have, whatever you see, the design, it shows also. I try, I like to try new things. Even if you see the stairs, it's a ship stairs. They use in ships, in the common space. When you walk, once you step up them, it's not normal stairs. So I like these new ideas, to implement and see things. Yeah, I think that's me. I like that.</p>
+
+      <p><strong>Is there any one thing which you would like to improve about your home, or that you feel it is missing?</strong><br>
+      I am doing this, my project, for four years, spending on this tower. Because they said Lakshman Jhula will have a glass in the side. So I also wanted something similar. So that's why I did that tower. And I will make it with the glass. And that I have to finish very soon. And then what is missing is actually a good yoga hall and meditation room. And that will come soon, this year, we will do that.</p>
+      <p>So you're saying when the platform is secure, you want to put glass walls up? Yeah. Even I wanted to put a glass roof. I don't want to put any board or something. I will put a glass roof. That's what my vision is. That's it. So it's gonna have a ceiling too? No ceiling. It's open.</p>
+      <p>There will be stairs. It's coming. We're working on that design with the glass, if I can make the stairs with the glass.</p>
+
+
+
+     
+      <!-- Add more Q&A as needed -->
+    </section>
+
+ <!-- Photo Gallery -->
+  <section class="gallery" id="gallery">
+  </section>
+
+  <!-- Navigation Buttons -->
+    <div class="flex justify-between max-w-md mx-auto pb-10">
+      <a href="PatriziaCevio.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">back</button>
+      </a>
+      <a href="BarnyChristiania.htm">
+        <button class="bg-white border border-gray-400 px-6 py-2 rounded hover:bg-gray-100">next</button>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img" src="" alt="zoomed image">
+  </div>
+
+  <!-- Script for Lightbox -->
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const galleryImages = [...document.querySelectorAll('#gallery img')];
+    let currentIndex = -1;
+    let touchStartX = null;
+
+    function showImage(index) {
+      const fullRes = galleryImages[index].dataset.full || galleryImages[index].src;
+      lightboxImg.src = fullRes;
+      lightbox.style.display = 'flex';
+      currentIndex = index;
+    }
+
+    function hideLightbox() {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+      currentIndex = -1;
+    }
+
+    function showNext() {
+      if (currentIndex < galleryImages.length - 1) {
+        showImage(currentIndex + 1);
+      }
+    }
+
+    function showPrev() {
+      if (currentIndex > 0) {
+        showImage(currentIndex - 1);
+      }
+    }
+
+    galleryImages.forEach((img, index) => {
+      img.addEventListener('click', () => showImage(index));
+    });
+
+    lightbox.addEventListener('click', hideLightbox);
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.style.display === 'flex') {
+        if (e.key === 'Escape') hideLightbox();
+        if (e.key === 'ArrowRight') showNext();
+        if (e.key === 'ArrowLeft') showPrev();
+      }
+    });
+
+    lightbox.addEventListener('touchstart', (e) => {
+      touchStartX = e.touches[0].clientX;
+    });
+
+    lightbox.addEventListener('touchend', (e) => {
+      if (touchStartX === null) return;
+      const touchEndX = e.changedTouches[0].clientX;
+      const diff = touchStartX - touchEndX;
+
+      if (Math.abs(diff) > 50) {
+        if (diff > 0) showNext(); else showPrev();
+      }
+      touchStartX = null;
+    });
+  </script>
+</body>
+</html>
